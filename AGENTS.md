@@ -38,12 +38,17 @@ The project root is the folder that contains `engine/`. All commands below run i
 If the user gave only a topic, choose the story yourself. Aim for **30-45 seconds, 6-9 scenes**.
 These reels work best as a **tiny story with one lesson**, told by a calm narrator:
 
+Default to **second-person narration**, addressing the viewer as **"You"** with matching
+"your" / "yourself" pronouns. Keep this viewpoint consistent throughout the script and captions.
+Adapt narration from reference videos to this viewpoint. Use another viewpoint when the user
+explicitly requests it.
+
 - **Scene 1 = hook**, 10 words or fewer, spoken immediately: a bold claim or a relatable truth
-  ("Most people quit right before they hit the treasure.").
+  ("You might quit right before you hit the treasure.").
 - **Struggle**: the figure tries (digging, climbing, rowing, pushing a boulder, running) and it is hard.
   Show time passing (a DAY counter, layers going by, the sun moving).
 - **Low point**: doubt, giving up, sitting with head down. Give it a beat of silence (`"pad": 0.9`).
-- **Turn**: what he couldn't see / one more try / a small decision.
+- **Turn**: what you couldn't see / one more try / a small decision.
 - **Payoff**: the reward (treasure, trophy, summit, finish line) and celebration.
 - **Last scene**: the lesson in 3-7 words, shown as a big `Title` too ("Keep digging."). No "thanks for watching".
 - One idea per scene, 7-14 spoken words each. Short sentences. Use "..." for a natural pause.
@@ -71,10 +76,10 @@ writing your first video) and `engine/src/videos/sample-motion-library/` for eve
   "musicMood": "hopeful",
   "musicCurve": [[0, 0.5], [18, 0.3], [24, 0.15], [32, 0.6], [34, 1]],
   "scenes": [
-    { "id": "hook", "component": "Hook", "narration": "Most people quit right before they hit the treasure.",
+    { "id": "hook", "component": "Hook", "narration": "You might quit right before you hit the treasure.",
       "sfx": [{ "sound": "whoosh", "at": 0.9, "volume": 0.25 }] },
-    { "id": "giveup", "component": "GiveUp", "narration": "So he sat down and whispered: maybe this just isn't for me.", "pad": 0.9 },
-    { "id": "swing", "component": "OneMoreSwing", "narration": "He stood up, and swung one more time.", "transition": "dip" }
+    { "id": "giveup", "component": "GiveUp", "narration": "So you sat down, wondering if this was really for you.", "pad": 0.9 },
+    { "id": "swing", "component": "OneMoreSwing", "narration": "You stood up, and swung one more time.", "transition": "dip" }
   ]
 }
 ```
@@ -324,6 +329,7 @@ Edge TTS is a free Microsoft web service; Kokoro is Apache-2.0. Burmese mode: No
 
 ## Done checklist
 
+- [ ] Narration and captions consistently address the viewer as "you", unless the user requested another viewpoint
 - [ ] 30-45 s (59 s max), hook in the first 2 s, a clear struggle -> low point -> turn -> payoff, one lesson
 - [ ] Every scene has natural motion (clips wrapped in `lagged`, idle instead of freezing, camera move)
 - [ ] sheet.png + motion strips reviewed: limbs attached, feet planted, hands on props, nothing under captions, no cut-off text, no red error screens
