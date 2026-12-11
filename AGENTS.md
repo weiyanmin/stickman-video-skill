@@ -7,6 +7,7 @@ head, line limbs) on flat, minimal vector scenes (black, earth cross-sections, w
 rewards (trophies, coins, treasure chests) and short punchy captions. Every frame is drawn in code
 (React + SVG in Remotion), the voice is free text-to-speech, the music and sound effects are synthesized,
 and captions are synced word by word. No paid APIs, no API keys, no stock footage.
+Every finished video also includes a custom YouTube thumbnail, a click-worthy title and a ready-to-paste description.
 
 The figure moves **naturally**: a real rig with joint angles, inverse kinematics (feet stay planted, hands
 stay on the shovel), easing and springs, anticipation, overlapping action and follow-through, breathing and
@@ -242,12 +243,89 @@ node tools/make.mjs <slug>
 
 Output: **`engine/renders/<slug>/<slug>.mp4`** (1080x1920, 30 fps, H.264 + AAC, ready for
 Shorts/TikTok/Reels). A 40 s video usually renders in 1-4 minutes. If it runs out of memory, add
-`--concurrency 1`. Then tell the user the full absolute path of the MP4 and its length, and
-offer to open the folder (`explorer` on Windows, `open` on macOS, `xdg-open` on Linux; run it
-for them if they want).
+`--concurrency 1`. Continue with the YouTube publishing deliverables in section 6, then deliver
+the complete pack and offer to open the folder (`explorer` on Windows, `open` on macOS,
+`xdg-open` on Linux; run it for them if they want).
 
 Changing narration later re-synthesizes only the changed scenes (`--revoice` forces all).
 Live preview with scrubbing: `npm run studio` (opens http://localhost:3000).
+
+## 6. Create the YouTube thumbnail, title and description
+
+Every finished video includes these three publishing deliverables by default. Create them yourself
+from the final script and rendered video, including when the user supplied only a topic.
+
+### Thumbnail
+
+Create an original poster in `src/videos/<slug>/thumbnail.tsx` using React + SVG and the existing rig,
+props and bundled fonts. Match the video's recurring character, palette and actual story. Choose an
+expressive pose and one clear visual conflict or payoff. Use strong contrast, a large subject, plenty
+of empty space, and 2-5 bold words that create curiosity about the story. Keep the key art and text
+inside generous margins and readable in a small mobile preview.
+
+For Shorts, render **2160x3840 PNG (9:16)** using the existing 1080x1920 design coordinates.
+YouTube currently recommends this portrait resolution for Shorts. Check the current upload guidance
+when a platform requirement affects delivery. [YouTube thumbnail guidance](https://support.google.com/youtube/answer/72431?hl=en)
+
+Use a standalone Remotion entry so the poster can be rendered independently. This minimal example
+shows the wiring. Replace its composition and copy with a design specific to the finished video.
+Static thumbnails can use a settled rig pose and a fixed `Title` frame.
+
+```tsx
+import React from "react";
+import { Composition, registerRoot, staticFile } from "remotion";
+import { loadFont } from "@remotion/fonts";
+import { Canvas, StickFigure, Trophy, Title, idle, lagged, POSES, C } from "../../stick";
+
+loadFont({ family: "Montserrat", url: staticFile("fonts/Montserrat-ExtraBold.woff2"), weight: "800" });
+loadFont({ family: "NotoSansMyanmar", url: staticFile("fonts/NotoSansMyanmar-Bold.ttf"), weight: "800" });
+
+const Thumbnail: React.FC = () => (
+  <Canvas bg={C.black}>
+    <Title text={"ONE MORE\nTRY?"} frame={30} x={505} y={350} size={104} accentWords={["try"]} />
+    <StickFigure x={350} y={1230} size={560}
+      pose={lagged((t) => idle(t, { base: POSES.think }), 1.5)} />
+    <Trophy x={760} y={1230} h={290} />
+  </Canvas>
+);
+
+registerRoot(() => (
+  <Composition id="Thumbnail" component={Thumbnail} width={2160} height={3840}
+    fps={30} durationInFrames={1} />
+));
+```
+
+Run inside `engine/`, after creating the video's render folder.
+
+```bash
+npx remotion still src/videos/<slug>/thumbnail.tsx Thumbnail renders/<slug>/thumbnail.png --frame=0
+```
+
+Open the exported PNG and inspect it at full size and as a small preview. Fix clipped text,
+unclear poses, weak contrast and distracting details, then render again. Verify the dimensions
+and file size against YouTube's current limits before delivering it.
+
+### YouTube title and description
+
+- Write one recommended, click-worthy title that accurately conveys the video's central conflict or
+  lesson. Use the topic's natural search terms, put the strongest words early, and aim for a concise
+  mobile-friendly title. Preserve an exact title the user explicitly requests. YouTube allows up to
+  100 characters. Save the final title as UTF-8 `renders/<slug>/youtube-title.txt`.
+- Write a ready-to-paste description in the video's language, using second person by default.
+  Open with the viewer's problem or the video's value, then summarize the actual story and takeaway
+  in 2-4 short sentences. Include applicable credits or source links and up to three relevant
+  hashtags when useful. Keep any factual claims grounded in the video and verified sources.
+  YouTube allows up to 5,000 characters. Save it as UTF-8 `renders/<slug>/youtube-description.txt`.
+- Make the thumbnail, title and description work together around the same story. Create curiosity
+  through the actual stakes and payoff. Keep wording specific and truthful.
+
+The title and description limits are documented in [YouTube's upload guidance](https://support.google.com/youtube/answer/57407?hl=en).
+
+### Final delivery
+
+Show the thumbnail image, give clickable absolute paths to the MP4 and all three publishing files,
+and include the recommended YouTube title and full description directly in your reply for copying.
+State the video's length, resolution, voice and music used. Offer to open the output folder.
 
 ## Voice engines and offline use
 
@@ -334,4 +412,7 @@ Edge TTS is a free Microsoft web service; Kokoro is Apache-2.0. Burmese mode: No
 - [ ] Every scene has natural motion (clips wrapped in `lagged`, idle instead of freezing, camera move)
 - [ ] sheet.png + motion strips reviewed: limbs attached, feet planted, hands on props, nothing under captions, no cut-off text, no red error screens
 - [ ] MP4 rendered; told the user the absolute path, length, and what voice/music were used
+- [ ] Original thumbnail rendered, dimensions/file size verified, and full-size + small-preview readability checked
+- [ ] YouTube title and description match the finished video and meet platform character limits
+- [ ] Thumbnail, youtube-title.txt and youtube-description.txt saved beside the MP4; image, file links and copy-ready text delivered
 - [ ] Burmese mode only: captions show Burmese correctly in the stills (no boxes/tofu), `burmese.py check` run or skipped with a reason

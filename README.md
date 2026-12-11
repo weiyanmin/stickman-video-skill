@@ -23,7 +23,10 @@ Works in **Claude Code, Codex, Cursor** (and other agents that read `AGENTS.md`)
 
 The AI installs everything it needs by itself (Node.js packages, renderer, voice) the first time
 (about 3-5 minutes, ~400 MB), writes the script, animates the scenes, checks still frames and motion strips,
-renders and tells you where the MP4 is: `engine/renders/<video-name>/<video-name>.mp4`.
+renders the MP4 and creates a matching YouTube thumbnail, title and description. The completed pack is
+saved in `engine/renders/<video-name>/` as `<video-name>.mp4`, `thumbnail.png`, `youtube-title.txt`
+and `youtube-description.txt`. The agent previews the thumbnail and gives you the title and description
+ready to copy.
 
 > If your editor asks for permission to run commands or use the internet, click **Allow/Approve**.
 > (In Codex, "Auto"/"Full access" mode avoids repeated prompts.)
