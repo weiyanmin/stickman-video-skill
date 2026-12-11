@@ -385,6 +385,30 @@ def align_text(audio: str | Path, text: str) -> dict:
 
 
 # --------------------------------------------------------------------------- Raj (llama.cpp) / Nara SAR transcription
+def extract_runtime_tar(archive: Path, destination: Path):
+    """Extract runtime files while keeping paths and links inside the runtime folder."""
+    import tarfile
+    destination = destination.resolve()
+    with tarfile.open(archive) as tf:
+        for member in tf:
+            target = (destination / member.name).resolve()
+            if not target.is_relative_to(destination):
+                raise ModelUnavailable(f"Runtime archive path escapes its folder: {member.name}")
+            if member.issym() or member.islnk():
+                link_base = target.parent if member.issym() else destination
+                link_target = (link_base / member.linkname).resolve()
+                if not link_target.is_relative_to(destination):
+                    raise ModelUnavailable(f"Runtime archive link escapes its folder: {member.name}")
+            elif not (member.isfile() or member.isdir()):
+                raise ModelUnavailable(f"Unsupported runtime archive entry: {member.name}")
+            # Keep executable bits while stripping special permission bits on older Python builds.
+            member.mode &= 0o755
+            if hasattr(tarfile, "data_filter"):
+                tf.extract(member, destination, filter="data")
+            else:
+                tf.extract(member, destination)
+
+
 def llama_server() -> str:
     exe = "llama-server.exe" if IS_WIN else "llama-server"
     found = shutil.which(exe)
@@ -392,7 +416,6 @@ def llama_server() -> str:
         return found
     for p in sorted((HOME / "llama").glob(f"**/{exe}")):
         return str(p)
-    import tarfile
     import urllib.request
     import zipfile
     mach = platform.machine().lower()
@@ -417,8 +440,7 @@ def llama_server() -> str:
     if arc.name.endswith(".zip"):
         zipfile.ZipFile(arc).extractall(dest)
     else:
-        with tarfile.open(arc) as tf:
-            tf.extractall(dest)
+        extract_runtime_tar(arc, dest)
     arc.unlink()
     for p in sorted(dest.glob(f"**/{exe}")):
         p.chmod(0o755)

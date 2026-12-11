@@ -1,5 +1,7 @@
 # Stickman Video Skill Pack 🧍
 
+[![MIT License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 Make **"Simply Animated" style stick-figure vertical videos** (YouTube Shorts / TikTok / Reels, 1080x1920 MP4)
 just by asking your AI code editor: a white stick figure on flat backgrounds (night, water, earth layers,
 grass, rocks), gold trophies, coins and chests, short punchy captions, a calm narrator, soft music and
@@ -11,6 +13,18 @@ sliding), anticipation and squash/stretch on jumps, overlapping action and follo
 easing, gentle camera push-ins/pans and impact shakes, scene cross-fades and pop-in captions.
 
 Works in **Claude Code, Codex, Cursor** (and other agents that read `AGENTS.md`), on **Windows, macOS and Linux**.
+
+## Example video
+
+**Why Poor People Stay Poor** follows a payday through bills, a phone purchase, and the choices and
+circumstances that shape your finances. The 46.4-second Short uses English narration, synced captions,
+original vector animation, and synthesized music and sound effects.
+
+<a href="https://github.com/weiyanmin/stickman-video-skill/raw/refs/heads/main/examples/why-poor-people-stay-poor.mp4">
+  <img src="examples/why-poor-people-stay-poor-thumbnail.png" alt="Watch Why Poor People Stay Poor — Work hard. Still broke?" width="270">
+</a>
+
+[Watch or download the example MP4](https://github.com/weiyanmin/stickman-video-skill/raw/refs/heads/main/examples/why-poor-people-stay-poor.mp4)
 
 ## How to use (3 steps)
 
@@ -59,4 +73,14 @@ about 0.4-1.3 GB of models into `engine/.burmese/`. English stays the default.
 
 Only need: internet for the first setup and for the voice. Node.js is installed by the AI if missing.
 
-Credits & licences: see `CREDITS.md` (MIT engine; Remotion is free for individuals and teams of up to 3).
+## Voice privacy
+
+The default Edge TTS voice sends narration text to Microsoft's speech service. For local speech
+synthesis after downloading the models, set `"engine": "kokoro"` for English or `"engine": "nara"`
+for Burmese in `video.json`. Caption alignment and Burmese transcript checks run locally.
+
+## License
+
+The skill pack and original engine code are available under the [MIT License](LICENSE).
+See [CREDITS.md](CREDITS.md) and [third_party/](third_party/) for upstream notices and component licenses.
+Remotion and bundled fonts have their own licensing terms, documented in the credits.
