@@ -1,0 +1,521 @@
+{
+ "slug": "why-poor-people-stay-poor",
+ "title": "Why Poor People Stay Poor",
+ "fps": 30,
+ "totalFrames": 1218,
+ "music": "gen/why-poor-people-stay-poor/music-emotional-41s-7-69c94c.wav",
+ "musicVolume": 0.18,
+ "duck": true,
+ "captions": true,
+ "captionY": 1380,
+ "captionStyle": "outline",
+ "lang": "en",
+ "scenes": [
+  {
+   "id": "hook",
+   "component": "Hook",
+   "narration": "Being poor can make every setback more expensive.",
+   "audio": "gen/why-poor-people-stay-poor/01-hook.mp3",
+   "start": 0,
+   "duration": 121,
+   "words": [
+    {
+     "t": "Being",
+     "s": 0.104,
+     "e": 0.339
+    },
+    {
+     "t": "poor",
+     "s": 0.352,
+     "e": 0.729
+    },
+    {
+     "t": "can",
+     "s": 0.742,
+     "e": 0.898
+    },
+    {
+     "t": "make",
+     "s": 0.898,
+     "e": 1.237
+    },
+    {
+     "t": "every",
+     "s": 1.471,
+     "e": 1.745
+    },
+    {
+     "t": "setback",
+     "s": 1.758,
+     "e": 2.383
+    },
+    {
+     "t": "more",
+     "s": 2.383,
+     "e": 2.604
+    },
+    {
+     "t": "expensive",
+     "s": 2.604,
+     "e": 3.294
+    }
+   ],
+   "sfx": [],
+   "transition": "fade"
+  },
+  {
+   "id": "payday",
+   "component": "Payday",
+   "narration": "Every payday, Sam pushed forward. Rent and food swallowed his wages.",
+   "audio": "gen/why-poor-people-stay-poor/02-payday.mp3",
+   "start": 121,
+   "duration": 187,
+   "words": [
+    {
+     "t": "Every",
+     "s": 0.091,
+     "e": 0.339
+    },
+    {
+     "t": "payday",
+     "s": 0.339,
+     "e": 0.911
+    },
+    {
+     "t": "Sam",
+     "s": 1.315,
+     "e": 1.615
+    },
+    {
+     "t": "pushed",
+     "s": 1.615,
+     "e": 1.914
+    },
+    {
+     "t": "forward",
+     "s": 1.927,
+     "e": 2.318
+    },
+    {
+     "t": "Rent",
+     "s": 2.721,
+     "e": 3.138
+    },
+    {
+     "t": "and",
+     "s": 3.529,
+     "e": 3.633
+    },
+    {
+     "t": "food",
+     "s": 3.633,
+     "e": 4.206
+    },
+    {
+     "t": "swallowed",
+     "s": 4.219,
+     "e": 4.688
+    },
+    {
+     "t": "his",
+     "s": 4.688,
+     "e": 4.805
+    },
+    {
+     "t": "wages",
+     "s": 4.805,
+     "e": 5.469
+    }
+   ],
+   "sfx": [],
+   "transition": "fade"
+  },
+  {
+   "id": "emergency",
+   "component": "Emergency",
+   "narration": "Then his car broke. Borrowing added another weight to next month's climb.",
+   "audio": "gen/why-poor-people-stay-poor/03-emergency.mp3",
+   "start": 308,
+   "duration": 158,
+   "words": [
+    {
+     "t": "Then",
+     "s": 0.104,
+     "e": 0.182
+    },
+    {
+     "t": "his",
+     "s": 0.182,
+     "e": 0.299
+    },
+    {
+     "t": "car",
+     "s": 0.299,
+     "e": 0.586
+    },
+    {
+     "t": "broke",
+     "s": 0.586,
+     "e": 1.029
+    },
+    {
+     "t": "Borrowing",
+     "s": 1.458,
+     "e": 1.966
+    },
+    {
+     "t": "added",
+     "s": 1.966,
+     "e": 2.266
+    },
+    {
+     "t": "another",
+     "s": 2.266,
+     "e": 2.8
+    },
+    {
+     "t": "weight",
+     "s": 2.8,
+     "e": 3.151
+    },
+    {
+     "t": "to",
+     "s": 3.32,
+     "e": 3.411
+    },
+    {
+     "t": "next",
+     "s": 3.411,
+     "e": 3.776
+    },
+    {
+     "t": "month's",
+     "s": 3.789,
+     "e": 4.023
+    },
+    {
+     "t": "climb",
+     "s": 4.023,
+     "e": 4.466
+    }
+   ],
+   "sfx": [],
+   "transition": "fade"
+  },
+  {
+   "id": "cycle",
+   "component": "Cycle",
+   "narration": "He worked longer, but the debt kept pulling him backward.",
+   "audio": "gen/why-poor-people-stay-poor/04-cycle.mp3",
+   "start": 466,
+   "duration": 112,
+   "words": [
+    {
+     "t": "He",
+     "s": 0.117,
+     "e": 0.169
+    },
+    {
+     "t": "worked",
+     "s": 0.182,
+     "e": 0.43
+    },
+    {
+     "t": "longer",
+     "s": 0.43,
+     "e": 0.938
+    },
+    {
+     "t": "but",
+     "s": 1.211,
+     "e": 1.328
+    },
+    {
+     "t": "the",
+     "s": 1.328,
+     "e": 1.445
+    },
+    {
+     "t": "debt",
+     "s": 1.445,
+     "e": 1.719
+    },
+    {
+     "t": "kept",
+     "s": 1.719,
+     "e": 2.018
+    },
+    {
+     "t": "pulling",
+     "s": 2.031,
+     "e": 2.357
+    },
+    {
+     "t": "him",
+     "s": 2.37,
+     "e": 2.448
+    },
+    {
+     "t": "backward",
+     "s": 2.448,
+     "e": 2.995
+    }
+   ],
+   "sfx": [],
+   "transition": "dip"
+  },
+  {
+   "id": "exhausted",
+   "component": "Exhausted",
+   "narration": "Exhausted, he sat down. There was nothing left for tomorrow.",
+   "audio": "gen/why-poor-people-stay-poor/05-exhausted.mp3",
+   "start": 578,
+   "duration": 152,
+   "words": [
+    {
+     "t": "Exhausted",
+     "s": 0.091,
+     "e": 0.768
+    },
+    {
+     "t": "he",
+     "s": 0.781,
+     "e": 0.885
+    },
+    {
+     "t": "sat",
+     "s": 0.885,
+     "e": 1.159
+    },
+    {
+     "t": "down",
+     "s": 1.159,
+     "e": 1.523
+    },
+    {
+     "t": "There",
+     "s": 1.94,
+     "e": 2.005
+    },
+    {
+     "t": "was",
+     "s": 2.005,
+     "e": 2.122
+    },
+    {
+     "t": "nothing",
+     "s": 2.135,
+     "e": 2.526
+    },
+    {
+     "t": "left",
+     "s": 2.526,
+     "e": 2.812
+    },
+    {
+     "t": "for",
+     "s": 2.826,
+     "e": 3.125
+    },
+    {
+     "t": "tomorrow",
+     "s": 3.138,
+     "e": 3.776
+    }
+   ],
+   "sfx": [],
+   "transition": "fade"
+  },
+  {
+   "id": "support",
+   "component": "Support",
+   "narration": "Then support arrived. A fairer paycheck. Help with the crushing payments.",
+   "audio": "gen/why-poor-people-stay-poor/06-support.mp3",
+   "start": 730,
+   "duration": 159,
+   "words": [
+    {
+     "t": "Then",
+     "s": 0.104,
+     "e": 0.247
+    },
+    {
+     "t": "support",
+     "s": 0.247,
+     "e": 0.638
+    },
+    {
+     "t": "arrived",
+     "s": 0.638,
+     "e": 1.159
+    },
+    {
+     "t": "A",
+     "s": 1.589,
+     "e": 1.641
+    },
+    {
+     "t": "fairer",
+     "s": 1.654,
+     "e": 1.992
+    },
+    {
+     "t": "paycheck",
+     "s": 2.005,
+     "e": 2.591
+    },
+    {
+     "t": "Help",
+     "s": 3.021,
+     "e": 3.19
+    },
+    {
+     "t": "with",
+     "s": 3.19,
+     "e": 3.294
+    },
+    {
+     "t": "the",
+     "s": 3.294,
+     "e": 3.359
+    },
+    {
+     "t": "crushing",
+     "s": 3.359,
+     "e": 3.711
+    },
+    {
+     "t": "payments",
+     "s": 3.724,
+     "e": 4.401
+    }
+   ],
+   "sfx": [],
+   "transition": "fade"
+  },
+  {
+   "id": "cushion",
+   "component": "Cushion",
+   "narration": "With room to breathe, he finally built a small cushion.",
+   "audio": "gen/why-poor-people-stay-poor/07-cushion.mp3",
+   "start": 889,
+   "duration": 139,
+   "words": [
+    {
+     "t": "With",
+     "s": 0.104,
+     "e": 0.247
+    },
+    {
+     "t": "room",
+     "s": 0.247,
+     "e": 0.599
+    },
+    {
+     "t": "to",
+     "s": 0.599,
+     "e": 0.703
+    },
+    {
+     "t": "breathe",
+     "s": 0.703,
+     "e": 1.263
+    },
+    {
+     "t": "he",
+     "s": 1.654,
+     "e": 1.732
+    },
+    {
+     "t": "finally",
+     "s": 1.732,
+     "e": 2.174
+    },
+    {
+     "t": "built",
+     "s": 2.175,
+     "e": 2.513
+    },
+    {
+     "t": "a",
+     "s": 2.708,
+     "e": 2.76
+    },
+    {
+     "t": "small",
+     "s": 2.76,
+     "e": 3.294
+    },
+    {
+     "t": "cushion",
+     "s": 3.294,
+     "e": 3.841
+    }
+   ],
+   "sfx": [],
+   "transition": "dip"
+  },
+  {
+   "id": "lesson",
+   "component": "Lesson",
+   "narration": "Escaping poverty takes more than effort. Help lighten the load.",
+   "audio": "gen/why-poor-people-stay-poor/08-lesson.mp3",
+   "start": 1028,
+   "duration": 190,
+   "words": [
+    {
+     "t": "Escaping",
+     "s": 0.104,
+     "e": 0.625
+    },
+    {
+     "t": "poverty",
+     "s": 0.625,
+     "e": 1.38
+    },
+    {
+     "t": "takes",
+     "s": 1.589,
+     "e": 2.018
+    },
+    {
+     "t": "more",
+     "s": 2.109,
+     "e": 2.396
+    },
+    {
+     "t": "than",
+     "s": 2.409,
+     "e": 2.539
+    },
+    {
+     "t": "effort",
+     "s": 2.539,
+     "e": 2.982
+    },
+    {
+     "t": "Help",
+     "s": 3.411,
+     "e": 3.594
+    },
+    {
+     "t": "lighten",
+     "s": 3.607,
+     "e": 3.88
+    },
+    {
+     "t": "the",
+     "s": 3.88,
+     "e": 3.958
+    },
+    {
+     "t": "load",
+     "s": 3.958,
+     "e": 4.349
+    }
+   ],
+   "sfx": [],
+   "transition": "fade"
+  }
+ ]
+}

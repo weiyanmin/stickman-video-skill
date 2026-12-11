@@ -1,0 +1,683 @@
+{
+ "slug": "why-poor-people-stay-poor-financial-habits",
+ "title": "Why Poor People Stay Poor",
+ "fps": 30,
+ "totalFrames": 1389,
+ "music": "gen/why-poor-people-stay-poor-financial-habits/music-calm-47s-7-4c43e7.wav",
+ "musicVolume": 0.15,
+ "duck": true,
+ "captions": true,
+ "captionY": 1365,
+ "captionStyle": "outline",
+ "lang": "en",
+ "scenes": [
+  {
+   "id": "hook",
+   "component": "Hook",
+   "narration": "Ever wonder why some people work harder every year but never seem to get ahead financially?",
+   "audio": "gen/why-poor-people-stay-poor-financial-habits/01-hook.mp3",
+   "start": 0,
+   "duration": 161,
+   "words": [
+    {
+     "t": "Ever",
+     "s": 0.089,
+     "e": 0.268
+    },
+    {
+     "t": "wonder",
+     "s": 0.279,
+     "e": 0.636
+    },
+    {
+     "t": "why",
+     "s": 0.636,
+     "e": 0.893
+    },
+    {
+     "t": "some",
+     "s": 0.893,
+     "e": 1.049
+    },
+    {
+     "t": "people",
+     "s": 1.06,
+     "e": 1.406
+    },
+    {
+     "t": "work",
+     "s": 1.406,
+     "e": 1.629
+    },
+    {
+     "t": "harder",
+     "s": 1.629,
+     "e": 2.031
+    },
+    {
+     "t": "every",
+     "s": 2.221,
+     "e": 2.478
+    },
+    {
+     "t": "year",
+     "s": 2.478,
+     "e": 2.824
+    },
+    {
+     "t": "but",
+     "s": 3.069,
+     "e": 3.192
+    },
+    {
+     "t": "never",
+     "s": 3.192,
+     "e": 3.46
+    },
+    {
+     "t": "seem",
+     "s": 3.471,
+     "e": 3.772
+    },
+    {
+     "t": "to",
+     "s": 3.772,
+     "e": 3.839
+    },
+    {
+     "t": "get",
+     "s": 3.85,
+     "e": 3.973
+    },
+    {
+     "t": "ahead",
+     "s": 3.973,
+     "e": 4.252
+    },
+    {
+     "t": "financially",
+     "s": 4.263,
+     "e": 4.855
+    }
+   ],
+   "sfx": [],
+   "transition": "fade"
+  },
+  {
+   "id": "salary",
+   "component": "Salary",
+   "narration": "Your salary arrives. Then rent, bills, food, and debt take everything.",
+   "audio": "gen/why-poor-people-stay-poor-financial-habits/02-salary.mp3",
+   "start": 161,
+   "duration": 152,
+   "words": [
+    {
+     "t": "Your",
+     "s": 0.089,
+     "e": 0.179
+    },
+    {
+     "t": "salary",
+     "s": 0.19,
+     "e": 0.569
+    },
+    {
+     "t": "arrives",
+     "s": 0.569,
+     "e": 1.172
+    },
+    {
+     "t": "Then",
+     "s": 1.529,
+     "e": 1.708
+    },
+    {
+     "t": "rent",
+     "s": 1.719,
+     "e": 2.02
+    },
+    {
+     "t": "bills",
+     "s": 2.254,
+     "e": 2.679
+    },
+    {
+     "t": "food",
+     "s": 2.757,
+     "e": 3.203
+    },
+    {
+     "t": "and",
+     "s": 3.549,
+     "e": 3.616
+    },
+    {
+     "t": "debt",
+     "s": 3.627,
+     "e": 3.839
+    },
+    {
+     "t": "take",
+     "s": 3.839,
+     "e": 4.04
+    },
+    {
+     "t": "everything",
+     "s": 4.051,
+     "e": 4.464
+    }
+   ],
+   "sfx": [],
+   "transition": "cut"
+  },
+  {
+   "id": "phone",
+   "component": "PhoneAd",
+   "narration": "You plan to save. Then... a new phone. Installments turn tomorrow's income into today's purchase.",
+   "audio": "gen/why-poor-people-stay-poor-financial-habits/03-phone.mp3",
+   "start": 313,
+   "duration": 185,
+   "words": [
+    {
+     "t": "You",
+     "s": 0.089,
+     "e": 0.145
+    },
+    {
+     "t": "plan",
+     "s": 0.145,
+     "e": 0.346
+    },
+    {
+     "t": "to",
+     "s": 0.346,
+     "e": 0.379
+    },
+    {
+     "t": "save",
+     "s": 0.379,
+     "e": 0.77
+    },
+    {
+     "t": "Then",
+     "s": 1.127,
+     "e": 1.272
+    },
+    {
+     "t": "a",
+     "s": 1.284,
+     "e": 1.306
+    },
+    {
+     "t": "new",
+     "s": 1.317,
+     "e": 1.529
+    },
+    {
+     "t": "phone",
+     "s": 1.529,
+     "e": 1.908
+    },
+    {
+     "t": "Installments",
+     "s": 2.266,
+     "e": 2.879
+    },
+    {
+     "t": "turn",
+     "s": 2.946,
+     "e": 3.192
+    },
+    {
+     "t": "tomorrow's",
+     "s": 3.192,
+     "e": 3.661
+    },
+    {
+     "t": "income",
+     "s": 3.705,
+     "e": 4.208
+    },
+    {
+     "t": "into",
+     "s": 4.353,
+     "e": 4.565
+    },
+    {
+     "t": "today's",
+     "s": 4.576,
+     "e": 5
+    },
+    {
+     "t": "purchase",
+     "s": 5,
+     "e": 5.614
+    }
+   ],
+   "sfx": [],
+   "transition": "cut"
+  },
+  {
+   "id": "future-bills",
+   "component": "FutureBills",
+   "narration": "Your future self inherits the bills.",
+   "audio": "gen/why-poor-people-stay-poor-financial-habits/04-future-bills.mp3",
+   "start": 498,
+   "duration": 84,
+   "words": [
+    {
+     "t": "Your",
+     "s": 0.078,
+     "e": 0.167
+    },
+    {
+     "t": "future",
+     "s": 0.179,
+     "e": 0.58
+    },
+    {
+     "t": "self",
+     "s": 0.58,
+     "e": 0.971
+    },
+    {
+     "t": "inherits",
+     "s": 1.083,
+     "e": 1.585
+    },
+    {
+     "t": "the",
+     "s": 1.585,
+     "e": 1.663
+    },
+    {
+     "t": "bills",
+     "s": 1.663,
+     "e": 2.143
+    }
+   ],
+   "sfx": [],
+   "transition": "dip"
+  },
+  {
+   "id": "skill-fund",
+   "component": "SkillFund",
+   "narration": "Someone earning the same learns a new skill and builds an emergency fund.",
+   "audio": "gen/why-poor-people-stay-poor-financial-habits/05-skill-fund.mp3",
+   "start": 582,
+   "duration": 136,
+   "words": [
+    {
+     "t": "Someone",
+     "s": 0.089,
+     "e": 0.324
+    },
+    {
+     "t": "earning",
+     "s": 0.324,
+     "e": 0.513
+    },
+    {
+     "t": "the",
+     "s": 0.513,
+     "e": 0.58
+    },
+    {
+     "t": "same",
+     "s": 0.58,
+     "e": 0.949
+    },
+    {
+     "t": "learns",
+     "s": 1.272,
+     "e": 1.518
+    },
+    {
+     "t": "a",
+     "s": 1.518,
+     "e": 1.551
+    },
+    {
+     "t": "new",
+     "s": 1.551,
+     "e": 1.83
+    },
+    {
+     "t": "skill",
+     "s": 1.83,
+     "e": 2.288
+    },
+    {
+     "t": "and",
+     "s": 2.534,
+     "e": 2.645
+    },
+    {
+     "t": "builds",
+     "s": 2.656,
+     "e": 2.946
+    },
+    {
+     "t": "an",
+     "s": 2.946,
+     "e": 3.002
+    },
+    {
+     "t": "emergency",
+     "s": 3.013,
+     "e": 3.493
+    },
+    {
+     "t": "fund",
+     "s": 3.493,
+     "e": 3.94
+    }
+   ],
+   "sfx": [],
+   "transition": "cut"
+  },
+  {
+   "id": "progress",
+   "component": "Progress",
+   "narration": "Over time, that skill helps them earn more.",
+   "audio": "gen/why-poor-people-stay-poor-financial-habits/06-progress.mp3",
+   "start": 718,
+   "duration": 85,
+   "words": [
+    {
+     "t": "Over",
+     "s": 0.078,
+     "e": 0.234
+    },
+    {
+     "t": "time",
+     "s": 0.234,
+     "e": 0.614
+    },
+    {
+     "t": "that",
+     "s": 0.971,
+     "e": 1.116
+    },
+    {
+     "t": "skill",
+     "s": 1.127,
+     "e": 1.496
+    },
+    {
+     "t": "helps",
+     "s": 1.496,
+     "e": 1.663
+    },
+    {
+     "t": "them",
+     "s": 1.663,
+     "e": 1.752
+    },
+    {
+     "t": "earn",
+     "s": 1.752,
+     "e": 1.875
+    },
+    {
+     "t": "more",
+     "s": 1.886,
+     "e": 2.221
+    }
+   ],
+   "sfx": [],
+   "transition": "fade"
+  },
+  {
+   "id": "realization",
+   "component": "Realization",
+   "narration": "You see the pattern. Spending habits, financial knowledge, limited opportunities, and debt all shape your options.",
+   "audio": "gen/why-poor-people-stay-poor-financial-habits/07-realization.mp3",
+   "start": 803,
+   "duration": 206,
+   "words": [
+    {
+     "t": "You",
+     "s": 0.089,
+     "e": 0.179
+    },
+    {
+     "t": "see",
+     "s": 0.179,
+     "e": 0.368
+    },
+    {
+     "t": "the",
+     "s": 0.368,
+     "e": 0.435
+    },
+    {
+     "t": "pattern",
+     "s": 0.435,
+     "e": 0.781
+    },
+    {
+     "t": "Spending",
+     "s": 1.127,
+     "e": 1.429
+    },
+    {
+     "t": "habits",
+     "s": 1.429,
+     "e": 1.964
+    },
+    {
+     "t": "financial",
+     "s": 2.098,
+     "e": 2.522
+    },
+    {
+     "t": "knowledge",
+     "s": 2.522,
+     "e": 3.025
+    },
+    {
+     "t": "limited",
+     "s": 3.214,
+     "e": 3.516
+    },
+    {
+     "t": "opportunities",
+     "s": 3.527,
+     "e": 4.297
+    },
+    {
+     "t": "and",
+     "s": 4.609,
+     "e": 4.732
+    },
+    {
+     "t": "debt",
+     "s": 4.743,
+     "e": 4.978
+    },
+    {
+     "t": "all",
+     "s": 5.089,
+     "e": 5.301
+    },
+    {
+     "t": "shape",
+     "s": 5.301,
+     "e": 5.58
+    },
+    {
+     "t": "your",
+     "s": 5.58,
+     "e": 5.703
+    },
+    {
+     "t": "options",
+     "s": 5.703,
+     "e": 6.261
+    }
+   ],
+   "sfx": [],
+   "transition": "dip"
+  },
+  {
+   "id": "context",
+   "component": "Context",
+   "narration": "Being poor isn't always about making bad choices. Sometimes, the system makes it harder to escape.",
+   "audio": "gen/why-poor-people-stay-poor-financial-habits/08-context.mp3",
+   "start": 1009,
+   "duration": 186,
+   "words": [
+    {
+     "t": "Being",
+     "s": 0.089,
+     "e": 0.29
+    },
+    {
+     "t": "poor",
+     "s": 0.29,
+     "e": 0.603
+    },
+    {
+     "t": "isn't",
+     "s": 0.692,
+     "e": 0.904
+    },
+    {
+     "t": "always",
+     "s": 0.904,
+     "e": 1.272
+    },
+    {
+     "t": "about",
+     "s": 1.284,
+     "e": 1.507
+    },
+    {
+     "t": "making",
+     "s": 1.507,
+     "e": 1.763
+    },
+    {
+     "t": "bad",
+     "s": 1.763,
+     "e": 2.054
+    },
+    {
+     "t": "choices",
+     "s": 2.054,
+     "e": 2.634
+    },
+    {
+     "t": "Sometimes",
+     "s": 3.002,
+     "e": 3.717
+    },
+    {
+     "t": "the",
+     "s": 3.884,
+     "e": 3.973
+    },
+    {
+     "t": "system",
+     "s": 3.984,
+     "e": 4.375
+    },
+    {
+     "t": "makes",
+     "s": 4.487,
+     "e": 4.676
+    },
+    {
+     "t": "it",
+     "s": 4.676,
+     "e": 4.743
+    },
+    {
+     "t": "harder",
+     "s": 4.743,
+     "e": 5.056
+    },
+    {
+     "t": "to",
+     "s": 5.067,
+     "e": 5.179
+    },
+    {
+     "t": "escape",
+     "s": 5.19,
+     "e": 5.647
+    }
+   ],
+   "sfx": [],
+   "transition": "fade"
+  },
+  {
+   "id": "future",
+   "component": "Future",
+   "narration": "But understanding your money is one step toward changing your future.",
+   "audio": "gen/why-poor-people-stay-poor-financial-habits/09-future.mp3",
+   "start": 1195,
+   "duration": 194,
+   "words": [
+    {
+     "t": "But",
+     "s": 0.1,
+     "e": 0.179
+    },
+    {
+     "t": "understanding",
+     "s": 0.179,
+     "e": 0.681
+    },
+    {
+     "t": "your",
+     "s": 0.681,
+     "e": 0.759
+    },
+    {
+     "t": "money",
+     "s": 0.759,
+     "e": 1.15
+    },
+    {
+     "t": "is",
+     "s": 1.284,
+     "e": 1.429
+    },
+    {
+     "t": "one",
+     "s": 1.44,
+     "e": 1.752
+    },
+    {
+     "t": "step",
+     "s": 1.752,
+     "e": 2.143
+    },
+    {
+     "t": "toward",
+     "s": 2.154,
+     "e": 2.578
+    },
+    {
+     "t": "changing",
+     "s": 2.679,
+     "e": 3.013
+    },
+    {
+     "t": "your",
+     "s": 3.013,
+     "e": 3.103
+    },
+    {
+     "t": "future",
+     "s": 3.103,
+     "e": 3.627
+    }
+   ],
+   "sfx": [],
+   "transition": "fade"
+  }
+ ]
+}

@@ -6,9 +6,15 @@ import * as v_sample_keep_digging_scenes from "./sample-keep-digging/scenes";
 import v_sample_keep_digging_timeline from "./sample-keep-digging/timeline.json";
 import * as v_sample_motion_library_scenes from "./sample-motion-library/scenes";
 import v_sample_motion_library_timeline from "./sample-motion-library/timeline.json";
+import * as v_why_poor_people_stay_poor_scenes from "./why-poor-people-stay-poor/scenes";
+import v_why_poor_people_stay_poor_timeline from "./why-poor-people-stay-poor/timeline.json";
+import * as v_why_poor_people_stay_poor_financial_habits_scenes from "./why-poor-people-stay-poor-financial-habits/scenes";
+import v_why_poor_people_stay_poor_financial_habits_timeline from "./why-poor-people-stay-poor-financial-habits/timeline.json";
 
 export const VIDEOS: Record<string, { scenes: SceneMap; timeline: Timeline }> = {
   "sample-burmese-keep-going": { scenes: v_sample_burmese_keep_going_scenes as unknown as SceneMap, timeline: v_sample_burmese_keep_going_timeline as Timeline },
   "sample-keep-digging": { scenes: v_sample_keep_digging_scenes as unknown as SceneMap, timeline: v_sample_keep_digging_timeline as Timeline },
   "sample-motion-library": { scenes: v_sample_motion_library_scenes as unknown as SceneMap, timeline: v_sample_motion_library_timeline as Timeline },
+  "why-poor-people-stay-poor": { scenes: v_why_poor_people_stay_poor_scenes as unknown as SceneMap, timeline: v_why_poor_people_stay_poor_timeline as Timeline },
+  "why-poor-people-stay-poor-financial-habits": { scenes: v_why_poor_people_stay_poor_financial_habits_scenes as unknown as SceneMap, timeline: v_why_poor_people_stay_poor_financial_habits_timeline as Timeline },
 };

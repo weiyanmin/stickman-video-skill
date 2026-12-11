@@ -1,0 +1,21 @@
+{
+  "title": "Why Poor People Stay Poor",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+12%",
+  "musicMood": "calm",
+  "musicVolume": 0.15,
+  "musicCurve": [[0,0.4],[7,0.42],[14,0.3],[20,0.18],[25,0.55],[31,0.65],[35,0.3],[42,0.45],[48,0.7]],
+  "captionY": 1365,
+  "tail": 0.3,
+  "scenes": [
+    {"id":"hook","component":"Hook","narration":"Ever wonder why some people work harder every year but never seem to get ahead financially?","pad":0.15},
+    {"id":"salary","component":"Salary","narration":"Your salary arrives. Then rent, bills, food, and debt take everything.","pad":0.25,"transition":"cut"},
+    {"id":"phone","component":"PhoneAd","narration":"You plan to save. Then... a new phone. Installments turn tomorrow's income into today's purchase.","pad":0.2,"transition":"cut"},
+    {"id":"future-bills","component":"FutureBills","narration":"Your future self inherits the bills.","pad":0.3,"transition":"dip"},
+    {"id":"skill-fund","component":"SkillFund","narration":"Someone earning the same learns a new skill and builds an emergency fund.","pad":0.25,"transition":"cut"},
+    {"id":"progress","component":"Progress","narration":"Over time, that skill helps them earn more.","pad":0.25},
+    {"id":"realization","component":"Realization","narration":"You see the pattern. Spending habits, financial knowledge, limited opportunities, and debt all shape your options.","pad":0.25,"transition":"dip"},
+    {"id":"context","component":"Context","narration":"Being poor isn't always about making bad choices. Sometimes, the system makes it harder to escape.","pad":0.2},
+    {"id":"future","component":"Future","narration":"But understanding your money is one step toward changing your future.","pad":2.2}
+  ]
+}

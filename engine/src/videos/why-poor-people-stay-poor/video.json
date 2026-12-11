@@ -1,0 +1,19 @@
+{
+  "title": "Why Poor People Stay Poor",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "-4%",
+  "musicMood": "emotional",
+  "musicVolume": 0.18,
+  "musicCurve": [[0,0.4],[9,0.35],[18,0.2],[23,0.12],[27,0.45],[33,0.8],[40,0.9]],
+  "captionY": 1380,
+  "scenes": [
+    {"id":"hook","component":"Hook","narration":"Being poor can make every setback more expensive.","pad":0.35},
+    {"id":"payday","component":"Payday","narration":"Every payday, Sam pushed forward. Rent and food swallowed his wages.","pad":0.35},
+    {"id":"emergency","component":"Emergency","narration":"Then his car broke. Borrowing added another weight to next month's climb.","pad":0.4},
+    {"id":"cycle","component":"Cycle","narration":"He worked longer, but the debt kept pulling him backward.","pad":0.35,"transition":"dip"},
+    {"id":"exhausted","component":"Exhausted","narration":"Exhausted, he sat down. There was nothing left for tomorrow.","pad":0.9},
+    {"id":"support","component":"Support","narration":"Then support arrived. A fairer paycheck. Help with the crushing payments.","pad":0.5},
+    {"id":"cushion","component":"Cushion","narration":"With room to breathe, he finally built a small cushion.","pad":0.4,"transition":"dip"},
+    {"id":"lesson","component":"Lesson","narration":"Escaping poverty takes more than effort. Help lighten the load.","pad":1.0}
+  ]
+}
