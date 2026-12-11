@@ -1,0 +1,394 @@
+{
+ "slug": "sample-motion-library",
+ "title": "Motion library (all action clips)",
+ "fps": 30,
+ "totalFrames": 1252,
+ "music": "gen/sample-motion-library/music-calm-42s-7-68567f.wav",
+ "musicVolume": 0.18,
+ "duck": true,
+ "captions": false,
+ "captionY": 1290,
+ "captionStyle": "outline",
+ "lang": "en",
+ "scenes": [
+  {
+   "id": "idle",
+   "component": "Idle",
+   "narration": "Idle: breathing, blinking and a slow weight shift.",
+   "audio": null,
+   "start": 0,
+   "duration": 115,
+   "words": [
+    {
+     "t": "Idle",
+     "s": 0.1,
+     "e": 0.452
+    },
+    {
+     "t": "breathing",
+     "s": 0.491,
+     "e": 1.137
+    },
+    {
+     "t": "blinking",
+     "s": 1.209,
+     "e": 1.737
+    },
+    {
+     "t": "and",
+     "s": 1.796,
+     "e": 2.031
+    },
+    {
+     "t": "a",
+     "s": 2.057,
+     "e": 2.174
+    },
+    {
+     "t": "slow",
+     "s": 2.187,
+     "e": 2.481
+    },
+    {
+     "t": "weight",
+     "s": 2.514,
+     "e": 2.925
+    },
+    {
+     "t": "shift",
+     "s": 2.97,
+     "e": 3.381
+    }
+   ],
+   "sfx": [],
+   "transition": "fade"
+  },
+  {
+   "id": "walk",
+   "component": "Walk",
+   "narration": "Walk cycle with planted feet.",
+   "audio": null,
+   "start": 115,
+   "duration": 108,
+   "words": [
+    {
+     "t": "Walk",
+     "s": 0.1,
+     "e": 0.426
+    },
+    {
+     "t": "cycle",
+     "s": 0.462,
+     "e": 0.853
+    },
+    {
+     "t": "with",
+     "s": 0.897,
+     "e": 1.223
+    },
+    {
+     "t": "planted",
+     "s": 1.259,
+     "e": 1.781
+    },
+    {
+     "t": "feet",
+     "s": 1.838,
+     "e": 2.23
+    }
+   ],
+   "sfx": [],
+   "transition": "fade"
+  },
+  {
+   "id": "run",
+   "component": "Run",
+   "narration": "Run with arm pump.",
+   "audio": null,
+   "start": 223,
+   "duration": 90,
+   "words": [
+    {
+     "t": "Run",
+     "s": 0.1,
+     "e": 0.439
+    },
+    {
+     "t": "with",
+     "s": 0.477,
+     "e": 0.9
+    },
+    {
+     "t": "arm",
+     "s": 0.947,
+     "e": 1.286
+    },
+    {
+     "t": "pump",
+     "s": 1.324,
+     "e": 1.832
+    }
+   ],
+   "sfx": [],
+   "transition": "fade"
+  },
+  {
+   "id": "jump",
+   "component": "Jump",
+   "narration": "Jump with anticipation and squash.",
+   "audio": null,
+   "start": 313,
+   "duration": 81,
+   "words": [
+    {
+     "t": "Jump",
+     "s": 0.1,
+     "e": 0.379
+    },
+    {
+     "t": "with",
+     "s": 0.41,
+     "e": 0.69
+    },
+    {
+     "t": "anticipation",
+     "s": 0.721,
+     "e": 1.447
+    },
+    {
+     "t": "and",
+     "s": 1.528,
+     "e": 1.752
+    },
+    {
+     "t": "squash",
+     "s": 1.776,
+     "e": 2.223
+    }
+   ],
+   "sfx": [],
+   "transition": "fade"
+  },
+  {
+   "id": "dig",
+   "component": "Dig",
+   "narration": "Dig with a shovel.",
+   "audio": null,
+   "start": 394,
+   "duration": 120,
+   "words": [
+    {
+     "t": "Dig",
+     "s": 0.1,
+     "e": 0.439
+    },
+    {
+     "t": "with",
+     "s": 0.477,
+     "e": 0.9
+    },
+    {
+     "t": "a",
+     "s": 0.947,
+     "e": 1.117
+    },
+    {
+     "t": "shovel",
+     "s": 1.135,
+     "e": 1.813
+    }
+   ],
+   "sfx": [],
+   "transition": "fade"
+  },
+  {
+   "id": "row",
+   "component": "Row",
+   "narration": "Row a boat.",
+   "audio": null,
+   "start": 514,
+   "duration": 120,
+   "words": [
+    {
+     "t": "Row",
+     "s": 0.1,
+     "e": 0.521
+    },
+    {
+     "t": "a",
+     "s": 0.568,
+     "e": 0.779
+    },
+    {
+     "t": "boat",
+     "s": 0.802,
+     "e": 1.434
+    }
+   ],
+   "sfx": [],
+   "transition": "fade"
+  },
+  {
+   "id": "climb",
+   "component": "Climb",
+   "narration": "Climb a ladder.",
+   "audio": null,
+   "start": 634,
+   "duration": 120,
+   "words": [
+    {
+     "t": "Climb",
+     "s": 0.1,
+     "e": 0.574
+    },
+    {
+     "t": "a",
+     "s": 0.626,
+     "e": 0.784
+    },
+    {
+     "t": "ladder",
+     "s": 0.802,
+     "e": 1.434
+    }
+   ],
+   "sfx": [],
+   "transition": "fade"
+  },
+  {
+   "id": "push",
+   "component": "Push",
+   "narration": "Push a boulder.",
+   "audio": null,
+   "start": 754,
+   "duration": 108,
+   "words": [
+    {
+     "t": "Push",
+     "s": 0.1,
+     "e": 0.495
+    },
+    {
+     "t": "a",
+     "s": 0.539,
+     "e": 0.697
+    },
+    {
+     "t": "boulder",
+     "s": 0.714,
+     "e": 1.425
+    }
+   ],
+   "sfx": [],
+   "transition": "fade"
+  },
+  {
+   "id": "giveup",
+   "component": "GiveUp",
+   "narration": "Give up, head down.",
+   "audio": null,
+   "start": 862,
+   "duration": 102,
+   "words": [
+    {
+     "t": "Give",
+     "s": 0.1,
+     "e": 0.502
+    },
+    {
+     "t": "up",
+     "s": 0.547,
+     "e": 0.869
+    },
+    {
+     "t": "head",
+     "s": 0.905,
+     "e": 1.307
+    },
+    {
+     "t": "down",
+     "s": 1.352,
+     "e": 1.835
+    }
+   ],
+   "sfx": [],
+   "transition": "fade"
+  },
+  {
+   "id": "point",
+   "component": "Point",
+   "narration": "Point at the goal.",
+   "audio": null,
+   "start": 964,
+   "duration": 78,
+   "words": [
+    {
+     "t": "Point",
+     "s": 0.1,
+     "e": 0.608
+    },
+    {
+     "t": "at",
+     "s": 0.665,
+     "e": 0.919
+    },
+    {
+     "t": "the",
+     "s": 0.947,
+     "e": 1.286
+    },
+    {
+     "t": "goal",
+     "s": 1.324,
+     "e": 1.832
+    }
+   ],
+   "sfx": [],
+   "transition": "fade"
+  },
+  {
+   "id": "chest",
+   "component": "OpenChest",
+   "narration": "Open the treasure.",
+   "audio": null,
+   "start": 1042,
+   "duration": 102,
+   "words": [
+    {
+     "t": "Open",
+     "s": 0.1,
+     "e": 0.432
+    },
+    {
+     "t": "the",
+     "s": 0.469,
+     "e": 0.735
+    },
+    {
+     "t": "treasure",
+     "s": 0.765,
+     "e": 1.43
+    }
+   ],
+   "sfx": [],
+   "transition": "fade"
+  },
+  {
+   "id": "celebrate",
+   "component": "Celebrate",
+   "narration": "Celebrate.",
+   "audio": null,
+   "start": 1144,
+   "duration": 108,
+   "words": [
+    {
+     "t": "Celebrate",
+     "s": 0.1,
+     "e": 1.315
+    }
+   ],
+   "sfx": [],
+   "transition": "fade"
+  }
+ ]
+}

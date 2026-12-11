@@ -1,0 +1,22 @@
+{
+  "title": "Keep digging: the treasure is closer than you think",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "-6%",
+  "musicMood": "hopeful",
+  "musicVolume": 0.2,
+  "musicCurve": [[0, 0.5], [8, 0.6], [13, 0.5], [18, 0.32], [20, 0.15], [24.5, 0.2], [29, 0.4], [32, 0.62], [33.5, 1], [40, 1]],
+  "captionY": 1390,
+  "scenes": [
+    { "id": "hook", "component": "Hook", "narration": "Most people quit right before they hit the treasure.", "pad": 0.5,
+      "sfx": [{ "sound": "whoosh", "at": 0.9, "volume": 0.25 }, { "sound": "sparkle", "at": 2.4, "volume": 0.3 }] },
+    { "id": "start", "component": "StartDigging", "narration": "He started digging, with a full heart and a simple dream.", "pad": 0.4 },
+    { "id": "timelapse", "component": "TimeLapse", "narration": "Day after day. Layer after layer. Nothing but dirt and rocks.", "pad": 0.4 },
+    { "id": "tired", "component": "Tired", "narration": "His hands hurt. His back ached. And still... no sign of gold.", "pad": 0.5 },
+    { "id": "giveup", "component": "GiveUp", "narration": "So he sat down and whispered: maybe this just isn't for me.", "pad": 0.9 },
+    { "id": "reveal", "component": "Reveal", "narration": "But what he couldn't see... the treasure was one swing away.", "pad": 0.7,
+      "sfx": [{ "sound": "swell", "at": 0.2, "volume": 0.3 }] },
+    { "id": "swing", "component": "OneMoreSwing", "narration": "He stood up, took a deep breath, and swung one more time.", "pad": 0.9, "transition": "dip" },
+    { "id": "end", "component": "KeepDigging", "narration": "Keep digging. It's closer than you think.", "pad": 1.2,
+      "sfx": [{ "sound": "success", "at": 0.1, "volume": 0.45 }, { "sound": "coin", "at": 0.5, "volume": 0.3 }, { "sound": "sparkle", "at": 1.4, "volume": 0.3 }] }
+  ]
+}

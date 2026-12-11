@@ -1,0 +1,10 @@
+{
+  "title": "__TITLE__",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "-6%",
+  "musicMood": "hopeful",
+  "scenes": [
+    { "id": "hook", "component": "Hook", "narration": "Replace this with a short hook of ten words or less.", "sfx": [{ "sound": "whoosh", "at": 0.2, "volume": 0.25 }] },
+    { "id": "payoff", "component": "Payoff", "narration": "Replace this with the one-line lesson.", "sfx": [{ "sound": "success", "at": 0.3, "volume": 0.4 }] }
+  ]
+}

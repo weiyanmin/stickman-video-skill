@@ -1,0 +1,20 @@
+{
+  "title": "Motion library (all action clips)",
+  "engine": "none",
+  "captions": false,
+  "musicMood": "calm",
+  "scenes": [
+    { "id": "idle", "component": "Idle", "narration": "Idle: breathing, blinking and a slow weight shift.", "minSeconds": 3.2 },
+    { "id": "walk", "component": "Walk", "narration": "Walk cycle with planted feet.", "minSeconds": 3.6 },
+    { "id": "run", "component": "Run", "narration": "Run with arm pump.", "minSeconds": 3 },
+    { "id": "jump", "component": "Jump", "narration": "Jump with anticipation and squash.", "minSeconds": 2.6 },
+    { "id": "dig", "component": "Dig", "narration": "Dig with a shovel.", "minSeconds": 4 },
+    { "id": "row", "component": "Row", "narration": "Row a boat.", "minSeconds": 4 },
+    { "id": "climb", "component": "Climb", "narration": "Climb a ladder.", "minSeconds": 4 },
+    { "id": "push", "component": "Push", "narration": "Push a boulder.", "minSeconds": 3.6 },
+    { "id": "giveup", "component": "GiveUp", "narration": "Give up, head down.", "minSeconds": 3.4 },
+    { "id": "point", "component": "Point", "narration": "Point at the goal.", "minSeconds": 2.6 },
+    { "id": "chest", "component": "OpenChest", "narration": "Open the treasure.", "minSeconds": 3.4 },
+    { "id": "celebrate", "component": "Celebrate", "narration": "Celebrate.", "minSeconds": 3 }
+  ]
+}

@@ -1,0 +1,15 @@
+// Everything a scene needs:  import { Canvas, Camera, StickFigure, idle, walk, ... } from "../../stick";
+export * from "./math";
+export * from "./rig";
+export * from "./poses";
+export * from "./clips";
+export * from "./figure";
+export * from "./canvas";
+export * from "./scenery";
+export * from "./props";
+export * from "./effects";
+export * from "./text";
+export * from "./palette";
+export { at } from "../types";
+export type { SceneProps, Word } from "../types";
+export * from "./captions";

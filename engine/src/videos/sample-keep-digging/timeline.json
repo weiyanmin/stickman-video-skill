@@ -1,0 +1,569 @@
+{
+ "slug": "sample-keep-digging",
+ "title": "Keep digging: the treasure is closer than you think",
+ "fps": 30,
+ "totalFrames": 1157,
+ "music": "gen/sample-keep-digging/music-hopeful-39s-7-b260b4.wav",
+ "musicVolume": 0.2,
+ "duck": true,
+ "captions": true,
+ "captionY": 1390,
+ "captionStyle": "outline",
+ "lang": "en",
+ "scenes": [
+  {
+   "id": "hook",
+   "component": "Hook",
+   "narration": "Most people quit right before they hit the treasure.",
+   "audio": "gen/sample-keep-digging/01-hook.mp3",
+   "start": 0,
+   "duration": 121,
+   "words": [
+    {
+     "t": "Most",
+     "s": 0.093,
+     "e": 0.306
+    },
+    {
+     "t": "people",
+     "s": 0.319,
+     "e": 0.638
+    },
+    {
+     "t": "quit",
+     "s": 0.638,
+     "e": 1.064
+    },
+    {
+     "t": "right",
+     "s": 1.33,
+     "e": 1.622
+    },
+    {
+     "t": "before",
+     "s": 1.636,
+     "e": 2.008
+    },
+    {
+     "t": "they",
+     "s": 2.021,
+     "e": 2.141
+    },
+    {
+     "t": "hit",
+     "s": 2.154,
+     "e": 2.367
+    },
+    {
+     "t": "the",
+     "s": 2.38,
+     "e": 2.46
+    },
+    {
+     "t": "treasure",
+     "s": 2.46,
+     "e": 3.112
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": 0.9,
+     "volume": 0.25
+    },
+    {
+     "sound": "sparkle",
+     "at": 2.4,
+     "volume": 0.3
+    }
+   ],
+   "transition": "fade"
+  },
+  {
+   "id": "start",
+   "component": "StartDigging",
+   "narration": "He started digging, with a full heart and a simple dream.",
+   "audio": "gen/sample-keep-digging/02-start.mp3",
+   "start": 121,
+   "duration": 130,
+   "words": [
+    {
+     "t": "He",
+     "s": 0.106,
+     "e": 0.16
+    },
+    {
+     "t": "started",
+     "s": 0.16,
+     "e": 0.638
+    },
+    {
+     "t": "digging",
+     "s": 0.652,
+     "e": 1.077
+    },
+    {
+     "t": "with",
+     "s": 1.33,
+     "e": 1.476
+    },
+    {
+     "t": "a",
+     "s": 1.476,
+     "e": 1.543
+    },
+    {
+     "t": "full",
+     "s": 1.543,
+     "e": 1.915
+    },
+    {
+     "t": "heart",
+     "s": 1.915,
+     "e": 2.354
+    },
+    {
+     "t": "and",
+     "s": 2.54,
+     "e": 2.62
+    },
+    {
+     "t": "a",
+     "s": 2.62,
+     "e": 2.66
+    },
+    {
+     "t": "simple",
+     "s": 2.66,
+     "e": 3.072
+    },
+    {
+     "t": "dream",
+     "s": 3.072,
+     "e": 3.537
+    }
+   ],
+   "sfx": [],
+   "transition": "fade"
+  },
+  {
+   "id": "timelapse",
+   "component": "TimeLapse",
+   "narration": "Day after day. Layer after layer. Nothing but dirt and rocks.",
+   "audio": "gen/sample-keep-digging/03-timelapse.mp3",
+   "start": 251,
+   "duration": 156,
+   "words": [
+    {
+     "t": "Day",
+     "s": 0.106,
+     "e": 0.253
+    },
+    {
+     "t": "after",
+     "s": 0.266,
+     "e": 0.479
+    },
+    {
+     "t": "day",
+     "s": 0.492,
+     "e": 0.771
+    },
+    {
+     "t": "Layer",
+     "s": 1.183,
+     "e": 1.543
+    },
+    {
+     "t": "after",
+     "s": 1.543,
+     "e": 1.835
+    },
+    {
+     "t": "layer",
+     "s": 1.835,
+     "e": 2.287
+    },
+    {
+     "t": "Nothing",
+     "s": 2.686,
+     "e": 3.005
+    },
+    {
+     "t": "but",
+     "s": 3.005,
+     "e": 3.285
+    },
+    {
+     "t": "dirt",
+     "s": 3.298,
+     "e": 3.63
+    },
+    {
+     "t": "and",
+     "s": 3.644,
+     "e": 3.75
+    },
+    {
+     "t": "rocks",
+     "s": 3.763,
+     "e": 4.388
+    }
+   ],
+   "sfx": [],
+   "transition": "fade"
+  },
+  {
+   "id": "tired",
+   "component": "Tired",
+   "narration": "His hands hurt. His back ached. And still... no sign of gold.",
+   "audio": "gen/sample-keep-digging/04-tired.mp3",
+   "start": 407,
+   "duration": 161,
+   "words": [
+    {
+     "t": "His",
+     "s": 0.106,
+     "e": 0.213
+    },
+    {
+     "t": "hands",
+     "s": 0.213,
+     "e": 0.558
+    },
+    {
+     "t": "hurt",
+     "s": 0.572,
+     "e": 0.931
+    },
+    {
+     "t": "His",
+     "s": 1.37,
+     "e": 1.463
+    },
+    {
+     "t": "back",
+     "s": 1.476,
+     "e": 1.755
+    },
+    {
+     "t": "ached",
+     "s": 1.769,
+     "e": 2.114
+    },
+    {
+     "t": "And",
+     "s": 2.527,
+     "e": 2.633
+    },
+    {
+     "t": "still",
+     "s": 2.633,
+     "e": 3.112
+    },
+    {
+     "t": "no",
+     "s": 3.431,
+     "e": 3.67
+    },
+    {
+     "t": "sign",
+     "s": 3.67,
+     "e": 3.989
+    },
+    {
+     "t": "of",
+     "s": 3.989,
+     "e": 4.082
+    },
+    {
+     "t": "gold",
+     "s": 4.082,
+     "e": 4.468
+    }
+   ],
+   "sfx": [],
+   "transition": "fade"
+  },
+  {
+   "id": "giveup",
+   "component": "GiveUp",
+   "narration": "So he sat down and whispered: maybe this just isn't for me.",
+   "audio": "gen/sample-keep-digging/05-giveup.mp3",
+   "start": 568,
+   "duration": 164,
+   "words": [
+    {
+     "t": "So",
+     "s": 0.106,
+     "e": 0.239
+    },
+    {
+     "t": "he",
+     "s": 0.253,
+     "e": 0.386
+    },
+    {
+     "t": "sat",
+     "s": 0.386,
+     "e": 0.705
+    },
+    {
+     "t": "down",
+     "s": 0.705,
+     "e": 1.183
+    },
+    {
+     "t": "and",
+     "s": 1.356,
+     "e": 1.543
+    },
+    {
+     "t": "whispered",
+     "s": 1.556,
+     "e": 2.168
+    },
+    {
+     "t": "maybe",
+     "s": 2.633,
+     "e": 2.832
+    },
+    {
+     "t": "this",
+     "s": 2.832,
+     "e": 3.019
+    },
+    {
+     "t": "just",
+     "s": 3.019,
+     "e": 3.271
+    },
+    {
+     "t": "isn't",
+     "s": 3.391,
+     "e": 3.657
+    },
+    {
+     "t": "for",
+     "s": 3.657,
+     "e": 3.83
+    },
+    {
+     "t": "me",
+     "s": 3.843,
+     "e": 4.136
+    }
+   ],
+   "sfx": [],
+   "transition": "fade"
+  },
+  {
+   "id": "reveal",
+   "component": "Reveal",
+   "narration": "But what he couldn't see... the treasure was one swing away.",
+   "audio": "gen/sample-keep-digging/06-reveal.mp3",
+   "start": 732,
+   "duration": 143,
+   "words": [
+    {
+     "t": "But",
+     "s": 0.106,
+     "e": 0.186
+    },
+    {
+     "t": "what",
+     "s": 0.199,
+     "e": 0.306
+    },
+    {
+     "t": "he",
+     "s": 0.306,
+     "e": 0.425
+    },
+    {
+     "t": "couldn't",
+     "s": 0.426,
+     "e": 0.678
+    },
+    {
+     "t": "see",
+     "s": 0.692,
+     "e": 1.223
+    },
+    {
+     "t": "the",
+     "s": 1.848,
+     "e": 1.928
+    },
+    {
+     "t": "treasure",
+     "s": 1.928,
+     "e": 2.354
+    },
+    {
+     "t": "was",
+     "s": 2.367,
+     "e": 2.513
+    },
+    {
+     "t": "one",
+     "s": 2.513,
+     "e": 2.899
+    },
+    {
+     "t": "swing",
+     "s": 2.899,
+     "e": 3.178
+    },
+    {
+     "t": "away",
+     "s": 3.178,
+     "e": 3.684
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "swell",
+     "at": 0.2,
+     "volume": 0.3
+    }
+   ],
+   "transition": "fade"
+  },
+  {
+   "id": "swing",
+   "component": "OneMoreSwing",
+   "narration": "He stood up, took a deep breath, and swung one more time.",
+   "audio": "gen/sample-keep-digging/07-swing.mp3",
+   "start": 875,
+   "duration": 143,
+   "words": [
+    {
+     "t": "He",
+     "s": 0.106,
+     "e": 0.173
+    },
+    {
+     "t": "stood",
+     "s": 0.173,
+     "e": 0.412
+    },
+    {
+     "t": "up",
+     "s": 0.412,
+     "e": 0.625
+    },
+    {
+     "t": "took",
+     "s": 0.904,
+     "e": 1.077
+    },
+    {
+     "t": "a",
+     "s": 1.077,
+     "e": 1.157
+    },
+    {
+     "t": "deep",
+     "s": 1.29,
+     "e": 1.609
+    },
+    {
+     "t": "breath",
+     "s": 1.609,
+     "e": 2.141
+    },
+    {
+     "t": "and",
+     "s": 2.367,
+     "e": 2.46
+    },
+    {
+     "t": "swung",
+     "s": 2.473,
+     "e": 2.766
+    },
+    {
+     "t": "one",
+     "s": 2.766,
+     "e": 2.886
+    },
+    {
+     "t": "more",
+     "s": 2.886,
+     "e": 3.045
+    },
+    {
+     "t": "time",
+     "s": 3.058,
+     "e": 3.457
+    }
+   ],
+   "sfx": [],
+   "transition": "dip"
+  },
+  {
+   "id": "end",
+   "component": "KeepDigging",
+   "narration": "Keep digging. It's closer than you think.",
+   "audio": "gen/sample-keep-digging/08-end.mp3",
+   "start": 1018,
+   "duration": 139,
+   "words": [
+    {
+     "t": "Keep",
+     "s": 0.106,
+     "e": 0.306
+    },
+    {
+     "t": "digging",
+     "s": 0.306,
+     "e": 0.705
+    },
+    {
+     "t": "It's",
+     "s": 1.13,
+     "e": 1.21
+    },
+    {
+     "t": "closer",
+     "s": 1.21,
+     "e": 1.636
+    },
+    {
+     "t": "than",
+     "s": 1.636,
+     "e": 1.769
+    },
+    {
+     "t": "you",
+     "s": 1.782,
+     "e": 1.915
+    },
+    {
+     "t": "think",
+     "s": 1.915,
+     "e": 2.42
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "success",
+     "at": 0.1,
+     "volume": 0.45
+    },
+    {
+     "sound": "coin",
+     "at": 0.5,
+     "volume": 0.3
+    },
+    {
+     "sound": "sparkle",
+     "at": 1.4,
+     "volume": 0.3
+    }
+   ],
+   "transition": "fade"
+  }
+ ]
+}

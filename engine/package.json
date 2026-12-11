@@ -1,0 +1,27 @@
+{
+  "name": "stickman-shorts-engine",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Simply-Animated style stick-figure vertical shorts animated purely with code (Remotion + free TTS + generated music)",
+  "scripts": {
+    "setup": "node tools/setup.mjs",
+    "doctor": "node tools/setup.mjs --check",
+    "make": "node tools/make.mjs",
+    "studio": "remotion studio src/index.ts"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.549",
+    "@remotion/cli": "4.0.549",
+    "@remotion/fonts": "4.0.549",
+    "@remotion/renderer": "4.0.549",
+    "msedge-tts": "2.1.1",
+    "react": "19.1.1",
+    "react-dom": "19.1.1",
+    "remotion": "4.0.549"
+  },
+  "devDependencies": {
+    "@types/react": "19.1.12",
+    "typescript": "5.9.2"
+  }
+}

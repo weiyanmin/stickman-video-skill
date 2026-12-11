@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node:*)",
+      "Bash(npm:*)",
+      "Bash(npx:*)",
+      "Bash(node.exe:*)",
+      "Bash(npm.cmd:*)",
+      "Bash(npx.cmd:*)",
+      "Bash(cd:*)",
+      "Bash(ls:*)",
+      "Bash(dir:*)",
+      "Bash(open:*)",
+      "Bash(explorer:*)",
+      "Bash(xdg-open:*)",
+      "Read(**)",
+      "Edit(engine/src/**)",
+      "Write(engine/src/**)"
+    ]
+  }
+}
